@@ -1,0 +1,143 @@
+@use "../custom" as  *;
+@use "../components/mixins" as  *;
+
+.header {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: $white;
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+
+    .hero-div {
+        flex: 1;
+        flex-direction: column;
+        // text-align: left;
+        align-items: flex-start;
+
+        h1 {
+            @include subHeaderFontSize;
+            padding-bottom: 0.4rem;
+        }
+
+        p {
+            color: $white-smoke;
+            letter-spacing: 3px;
+        }
+
+        .hero-btns {
+            margin-top: 2.8rem;
+
+            button {
+                border: 3.5px solid $white;
+                border-radius: 2rem;
+                padding: 0.8rem 2rem;
+                text-transform: uppercase;
+            }
+        }
+
+        .btn-trans {
+            color: $white;
+            // display: none;
+            transition: $transition;
+
+            &:hover {
+                background: $primary;
+                border-color: $primary;
+            }
+        }
+
+        .btn-white {
+            background: $white;
+            color: $night-rider;
+            transition: $transition;
+
+            &:hover {
+                background: transparent;
+                color: $white;
+            }
+        }
+    }
+}
+
+.intro {
+    text-align: center;
+    padding-top: 7rem;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url(../../static/images/hero-bg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    // @include gradient;
+    min-height: 100vh;
+    color: $white;
+
+    &-img {
+        width: 100%;
+        border-radius: 10%;
+    }
+
+    p {
+        margin: 2rem auto;
+
+        @include media-breakpoint-up(lg) {
+            width: 70%;
+        }
+    }
+
+    &-name {
+        white-space: nowrap;
+        @include headerFontSize;
+        display: block;
+        color: $white;
+        font-weight: 600;
+    }
+
+    &-tagline {
+        @include subHeaderFontSize;
+        font-weight: 500;
+    }
+
+    &-link {
+        font-weight: 500;
+        text-decoration: none;
+
+        &:hover {
+            color: $accent;
+        } 
+    }
+
+    .video-box {
+        position: relative;
+
+        img {
+            width: 65%;
+            margin-top: 2rem;
+
+            @include media-breakpoint-down(lg) {
+                display: none
+            }
+        }
+
+        a {
+            @include absoluteCenter;
+
+            span {
+
+                i {
+
+                    font-size: 6rem;
+                    color: $primary;
+
+                }
+
+            }
+
+        }
+
+    }
+
+}

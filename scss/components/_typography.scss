@@ -1,0 +1,10 @@
+@use '../custom' as *;
+
+.gradient-text {
+    background-image: linear-gradient(to right, $primary, $secondary);
+    background-size: 100%;
+    background-position: center;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;    
+}

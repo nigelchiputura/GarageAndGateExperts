@@ -1,0 +1,29 @@
+@use "../custom" as *;
+@use "../components/mixins" as *;
+
+.btn-general {
+    padding: 0.9375rem;
+    margin: 0.5rem 0;
+    font-weight: 500;
+    background-color: $white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    text-align: left;
+    // @include transitionProperty;
+
+    span {
+        // background-color: $primary;
+
+        i {
+            margin-left: 10px;
+            // color: $primary;
+            font-size: 1rem;
+        }
+    }
+    &:hover {
+        background-color: $primary;
+        color: $white;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garage and Gate Experts</title>
+    <link rel="stylesheet" href="./static/css/fontawesome.css">
+    <link rel="stylesheet" href="./static/css/style.css">
+    <link rel="stylesheet" href="./static/css/normalize.css">
+</head>
+
+<template id="template">
+    <div class="" id="content-div">
+        <div id="heading">
+            <span><i class="" id="icon"></i></span>
+            <h2></h2>
+        </div>
+        <div class="line"></div>
+        <p class="text p1"></p>
+        <p class="text p2"></p>
+        <p class="text p3"></p>
+        <ul></ul>
+    </div>
+</template>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-light menu fixed-top">
+            <div class="container">
+                <a class="navbar-brand logo" href="/#home">
+                    Garage.<span>Experts</span>
+                    <!-- <img src="./static/images/logo.png" alt="" style="width: 150px;"> -->
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation" id="navbar-toggler">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                    <ul class="navbar-nav mr-auto">
+                        <li class="nav-item"><a class="nav-link" href="./#">Welcome</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./#services">Services</a></li>
+                        <li class="nav-item active"><a class="nav-link" href="./#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./#testimonials">Testimonials</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </nav>
+
+    </header>
+
+    <section id="home" class="intro section">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-12 mb-3">
+                    <h1 class="display-2">
+                        <span class="fade-in-down intro-name" style="animation-delay: 0.3s;">
+                            Protect What Matters Most
+                        </span>
+                    </h1>
+                    <p class="intro-tagline fade-in-up" style="animation-delay: 0.6s;">
+                        Your Home | Your Safety | Our Priority
+                    </p>
+                    <p class="display-2--description lh-base fade-in-up" style="animation-delay: 0.6s;">
+                        Gate installations, intercom systems, fingerprint biometrics,
+                        and more — combining security and convenience with trusted technical expertise.
+                    </p>
+
+                    <div class="row fade-in-up" style="animation-delay: 0.8s;">
+                        <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                            <a href="./pages/services.html">
+                                <button type="button" class="btn btn-general">
+                                    Contact Us<span><i class="fas fa-briefcase"></i></span>
+                                </button>
+                            </a>
+                        </div>
+                        <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                            <a href="./#contact" class="mt-2">
+                                <button type="button" class="btn btn-general">
+                                    Hire Us<span><i class="fas fa-phone"></i></span>
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+            <path fill="#f9f9f9" fill-opacity="1"
+                d="M0,128L30,112C60,96,120,64,180,69.3C240,75,300,117,360,149.3C420,181,480,203,540,197.3C600,192,660,160,720,138.7C780,117,840,107,900,122.7C960,139,1020,181,1080,176C1140,171,1200,117,1260,85.3C1320,53,1380,43,1410,37.3L1440,32L1440,320L1410,320C1380,320,1320,320,1260,320C1200,320,1140,320,1080,320C1020,320,960,320,900,320C840,320,780,320,720,320C660,320,600,320,540,320C480,320,420,320,360,320C300,320,240,320,180,320C120,320,60,320,30,320L0,320Z">
+            </path>
+        </svg>
+    </section>
+
+    <!-- END HEADER -->
+
+    <!-- SERVICES SECTION -->
+
+    <section class="detail" id="services">
+        <div class="container">
+            <div class="title">
+                <h2>What We Do</h2>
+                <p class="text">Trusted Technical Solutions for Homes & Businesses.</p>
+            </div>
+
+            <div class="services-row" id="service-container"></div>
+
+            <a href="" class="btn btn-outline-primary">Learn More About Our Services</a>
+        </div>
+    </section>
+
+    <!-- END SERVICES SECTION -->
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about fade-in" id="about">
+        <div class="container">
+            <div class="title">
+                <h2>About Us</h2>
+                <p class="text">
+                    Your tech support partner in reliability and trust.
+                </p>
+            </div>
+
+            <div class="row">
+
+                <div class="about-left col-md-6" id="about-item-container-right"></div>
+
+                <div class="about-right col-md-6" id="about-item-container-left"></div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- END ABOUT SECTION -->
+
+    <script src="./static/js/bootstrap.bundle.min.js"></script>
+    <script src="./static/js/jquery-3.7.1.js"></script>
+    <script src="./static/js/script.js"></script>
+    <script src="./static/js/templateGenerator.js" type="module"></script>
+
+</body>
+
+</html>

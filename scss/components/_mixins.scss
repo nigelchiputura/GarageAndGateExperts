@@ -1,0 +1,46 @@
+@use '../custom' as *;
+
+// GRADIENT MIXIN
+@mixin gradient {
+    background-image: linear-gradient(to right, rgba($primary, 0.8), rgba($accent, 0.7));
+}
+
+// TRANSITION PROPERTY
+@mixin transitionProperty {
+    transition-duration: 0.3s;
+    transition-property: all;
+}
+
+@mixin shadowEffect {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+@mixin textShadowEffect {
+    text-shadow: 0px 6px 6px $black;
+}
+
+@mixin headerFontSize {
+    font-size:  min(6.5vw, 2.3rem);
+}
+
+@mixin subHeaderFontSize {
+    font-size: min(4.5vw, 1.3rem);
+}
+
+@mixin optimalFontSize {
+    font-size: clamp(1rem, 2.5vh, 1.5rem);
+}
+
+// ABSOLUTE CENTER
+@mixin absoluteCenter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% -50%);
+}
+
+// TRANSITION PROPERTY
+@mixin transitionProperty {
+    transition-duration: 800ms;
+    transition-property: all;
+}

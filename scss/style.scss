@@ -1,0 +1,15 @@
+@use "custom";
+
+// Import the components
+@use "./components/mixins";
+@use "./components/navbar";
+@use "./components/media";
+@use "./components/animations";
+@use "./components/buttons";
+
+// Import the sections
+@use "./sections/intro";
+@use "./sections/services";
+@use "./sections/about";
+@use "./sections/video";
+@use "./sections/team";

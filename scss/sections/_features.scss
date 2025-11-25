@@ -1,0 +1,49 @@
+@use "../custom" as *;
+
+.feature {
+    background-color: $white;
+
+    .title {
+        text-align: left;
+    }
+
+    &-left {
+
+        img {
+            width: 80%;
+            margin: 0 auto;
+        }
+    }
+
+    &-right {
+        margin-top: 4rem;
+    }
+
+    &-item {
+        margin: 1.4rem 0;
+        display: flex;
+        flex-direction: column;
+
+        h2 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            font-weight: 300;
+            opacity: 0.85;
+        }
+
+        span {
+            font-size: 1.1rem;
+            color: $white;
+            background: $primary;
+            align-self: flex-start;
+            padding: 0.4rem 0.7rem;
+            border-radius: 2px;
+            margin-right: 1.4rem;
+        }
+
+        #heading {
+            display: flex;
+            margin-bottom: 10px;
+        }
+    }
+}

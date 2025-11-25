@@ -1,0 +1,105 @@
+@use '../custom' as *;
+@use '../components/mixins' as *;
+
+@media screen and (min-width: 768px) {
+
+    .services-row {        
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 2rem;
+    }
+    
+    .detail {
+
+        &-item {
+            margin: 0;
+        }
+    }
+
+    .team-item {
+        margin: 0;
+    }
+}
+
+@media screen and (min-width: 992px) {
+
+    // .navbar {
+    //     background: transparent;
+    //     margin-top: 1.4rem;
+
+    //     .container {
+    //         display: flex;
+    //         align-items: center;
+    //         justify-content: space-between;
+
+    //         .navbar-brand {
+    //             color: $white-smoke;
+    //             @include subHeaderFontSize;
+    //         }
+    //     }
+
+    //     .navbar-toggler {
+    //         display: none;
+    //     }
+
+    //     .navbar-collapse {
+    //         display: block !important;
+    //     }
+
+    //     .navbar-nav {
+    //         display: flex;
+    //         margin: 0;
+    //     }
+
+    //     .nav-item {
+    //         margin-left: 1.8rem;
+    //     }
+
+    //     .nav-link {
+    //         color: $white-smoke;
+    //     }
+    // }
+
+    /* navbar change */
+    .cng-navbar {
+        -webkit-box-shadow: 0 2px 5px 0 rgba(207, 205, 207);
+        -moz-box-shadow: 0 2px 5px 0 rgba(207, 205, 207);
+        box-shadow: 0 2px 5px 0 rgba(207, 205, 207);
+        margin-top: 0;
+        background: $white !important;
+
+        .navbar-brand {
+            color: $night-rider !important;
+        }
+
+        .nav-link {
+            color: $night-rider;
+        }
+    }
+
+    // .feature {
+
+    //     .row {
+    //         display: grid;
+    //         grid-template-columns: repeat(2, 1fr);
+    //         align-items: center;
+    //         column-gap: 2rem;
+    //     }
+
+    //     &-right {
+    //         margin-top: 0;
+    //     }
+    // }
+}
+
+@media screen and (min-width: 1200px) {
+    .services-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 2rem;
+    }
+
+    .hero-div {
+        width: 70%;
+    }
+}

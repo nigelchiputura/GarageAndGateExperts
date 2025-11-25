@@ -1,0 +1,61 @@
+@use "../custom" as *;
+
+.team {
+
+    .row {
+        margin-top: 2rem;
+    }
+
+    .team-item {
+        margin: 2rem 0;
+    }
+
+    .team-img {
+        position: relative;
+
+        .team-icons {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            background-color: $white-smoke;
+            opacity: 0;
+            transition: $transition;
+            
+            a {
+                color: $night-rider;
+                width: 50px;
+                height: 50px;
+                transition: $transition;
+
+                &:hover {
+                    background: $primary;
+                    color: $white;
+                }
+            }
+        }
+
+        &:hover .team-icons {
+            opacity: 1;
+        }
+
+        .team-info {
+            text-align: center;
+            padding: 1.5rem;
+            line-height: 1;
+
+            h3 {
+                font-size: 1.4rem;
+                color: $night-rider;
+            }
+
+            span {
+                font-size: 0.85rem;
+                letter-spacing: 1px;
+                font-weight: 500;
+                opacity: 0.7;
+            }
+        }
+    }
+}

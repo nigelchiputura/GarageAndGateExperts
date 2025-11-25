@@ -1,0 +1,79 @@
+@use '../custom' as *;
+@use '../components/mixins' as *;
+
+// .custom-container {
+//   width: 90%;
+//   max-width: $max-width;
+//   margin: auto;
+//   padding: 2rem 0;
+// }
+
+.navbar {
+    // @include gradient;
+    // background-image: transparent;
+    // padding: 1.5rem 0;
+    background: transparent !important;
+    // background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)) !important;
+
+    @include media-breakpoint-down(lg) {
+        background: rgba($white, 0.8) !important;
+        
+        a {color: $night-rider !important};
+    }
+    
+    @include transitionProperty;
+    z-index: 1;
+    
+    .logo {
+        color: $white;
+        font-weight: 600;
+        font-size: 2rem;
+
+        span {
+            color: $primary;
+        }
+    }
+
+    li {
+        padding: 0 0.7rem;
+
+        a {
+            color: $white;
+            text-transform: capitalize;
+            font-weight: 600;
+
+        &:hover {
+            color: $primary;
+            // text-decoration: overline;
+            }
+        }
+    }
+    &__button {
+        // border: 2px solid $primary;
+        @include gradient;
+        color: $white;
+    }
+    @media screen and (min-width: 992px) {
+     &__button {
+        position: absolute;
+        right: 60px;
+        top: 10px;
+        }   
+    }
+}
+
+.cng-navbar {
+    -webkit-box-shadow: 0 2px 5px 0 rgba(207, 205, 207);
+    -moz-box-shadow: 0 2px 5px 0 rgba(207, 205, 207);
+    box-shadow: 0 2px 5px 0 rgba(207, 205, 207);
+    margin-top: 0;
+    background: $white !important;
+
+    .navbar-brand {
+        color: $night-rider !important;
+    }
+
+    .nav-link {
+        color: $night-rider;
+    }
+}
